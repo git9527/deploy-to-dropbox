@@ -54,7 +54,7 @@ Now you are ready to upload the file to Dropbox with the following step in your 
       DROPBOX_APP_KEY: ${{ secrets.DROPBOX_APP_KEY }}
       DROPBOX_APP_SECRET: ${{ secrets.DROPBOX_APP_SECRET }}
       DROPBOX_DESTINATION_PATH_PREFIX: <Your Dropbox folder path>
-      DROPBOX_UPLOAD_MODE: override
+      DROPBOX_UPLOAD_MODE: overwrite
       GLOB_PATTERN: **/*
       IGNORE_LOCAL_PATH: false
       DEBUG: false
