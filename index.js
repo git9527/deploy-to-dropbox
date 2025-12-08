@@ -71,7 +71,7 @@ glob(globSource, {}, async (err, files) => {
   }
   console.log('files to be uploaded:', files)
   const accessToken = await refreshAccessToken(refreshToken, clientId, clientSecret)
-  console.log('Successfully get access token:', accessToken)
+  console.log('Successfully refreshed access token')
   const dbx = new Dropbox({accessToken: accessToken})
   for (const file of files) {
     await uploadMuhFile(file, dbx)
