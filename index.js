@@ -21,7 +21,7 @@ function uploadMuhFile(filePath, dbx) {
   }
   let remotePrefix = dropboxPathPrefix
   if (!remotePrefix.startsWith('/')) {
-    console.log('remote prefix does start end with /, adding it')
+    console.log('remote prefix does start with /, adding it')
     remotePrefix = '/' + remotePrefix
   }
   const destinationPath = `${remotePrefix}${localFilePath}`
